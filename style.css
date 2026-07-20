@@ -1,0 +1,327 @@
+/* ==========================================
+
+   Google Fonts
+========================================== */
+html{
+    scroll-behavior:smooth;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap');
+
+/* ==========================================
+   Global Reset
+========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   Body Styling
+========================================== */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8F9FA;
+    color: #2C3E50;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   Heading Font
+========================================== */
+h1,
+h2,
+h3,
+.logo {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ==========================================
+   Navigation Bar
+========================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+
+    background-color: #FFFFFF;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 10%;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+    z-index: 1000;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #E67E22;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2C3E50;
+    font-weight: 500;
+}
+.nav-links a:hover {
+    color: #E67E22;
+}
+.btn {
+    text-decoration: none;
+    background-color: #E67E22;
+    color: #FFFFFF;
+
+    padding: 12px 24px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+.btn:hover{
+    transform:translateY(-3px);
+}
+.btn{
+    cursor:pointer;
+}
+
+/* ==========================================
+   Hero Section
+========================================== */
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 150px 10% 80px;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-text span {
+    color: #E67E22;
+}
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.hero-btn {
+    display: inline-block;
+    background-color: #E67E22;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.hero-btn{
+    cursor:pointer;
+}
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+/* ==========================================
+   Features Section
+========================================== */
+
+.features {
+    background-color: #FFFFFF;
+    padding: 80px 10%;
+    text-align: center;
+}
+.features h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.features-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+.feature-card {
+    background-color: #F8F9FA;
+
+    padding: 40px 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+.icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.feature-card h3 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+.feature-card p {
+    color: #555;
+}/* ==========================================
+   About Section
+========================================== */
+
+.about{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:80px 10%;
+    background:#F8F9FA;
+}
+
+.about-image{
+    flex:1;
+}
+
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.about-text a{
+    color:#E67E22;
+    font-weight:600;
+    text-decoration:underline;
+}
+/* ==========================================
+   Footer
+========================================== */
+
+.footer {
+    background-color: #2C3E50;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.footer p {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+/* ==========================================
+   Responsive Design
+========================================== */
+
+/* Image Hover Effect */
+
+.hero-image img:hover,
+.about-image img:hover {
+    transform: scale(1.03);
+}
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* Hero Section */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    /* Features Section */
+    .features {
+        padding: 40px 20px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* About Section */
+    .about {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
