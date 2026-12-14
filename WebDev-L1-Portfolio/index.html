@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mehret Araya | Portfolio</title>
   <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/4d8b4b7c2b.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -16,24 +12,23 @@
 
 <nav>
   <h2><span style="color:#a8741a">Mehret</span></h2>
-  <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+  <button class="hamburger" type="button" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <ul id="nav-menu">
-    <li><a href="#" onclick="scrollToSection('home')">Home</a></li>
-    <li><a href="#" onclick="scrollToSection('about')">About</a></li>
-    <li><a href="#" onclick="scrollToSection('skills')">Skills</a></li>
-    <li><a href="#" onclick="scrollToSection('projects')">Projects</a></li>
-    <li><a href="#" onclick="scrollToSection('experience')">Experience</a></li>
-    <li><a href="#" onclick="scrollToSection('contact')">Contact</a></li>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
     
 
 <section id="home">
-  <h1>Hi, I'm Mehret Araya</h1>
+  <div class="hero-copy"><p class="eyebrow">Portfolio</p><h1>Hi, I'm Mehret Araya</h1>
   <p class="animated-subtitle">Aspiring Software Engineer | Frontend Developer | AI Enthusiast</p>
-  <img src="mom.jpg" alt="My profile picture" class="profile-pic">
   <div class="buttons">
     <button onclick="scrollToSection('projects')">View Work</button>
     <button onclick="scrollToSection('contact')">Contact Me</button>
@@ -42,22 +37,24 @@
   <a href="cv.pdf" download="Mehret_Araya_CV.pdf" class="cv-btn">Download CV</a>
 
   <div class="social-icons">
-    <a href="https://github.com/mehret-araya" target="_blank">
-      <i class="fab fa-github"></i>
+    <a href="https://github.com/mehret-araya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      GitHub
     </a>
 
-    <a href="https://www.linkedin.com/in/mehret-araya" target="_blank">
-      <i class="fab fa-linkedin"></i>
+    <a href="https://www.linkedin.com/in/mehret-araya" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      LinkedIn
     </a>
 
-    <a href="https://www.facebook.com/mihret.araya" target="_blank">
-      <i class="fab fa-facebook"></i>
+    <a href="https://www.facebook.com/mihret.araya" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      Facebook
     </a>
     
-    <a href="https://www.instagram.com/mehret.ar/" target="_blank">
-      <i class="fab fa-instagram"></i>
+    <a href="https://www.instagram.com/mehret.ar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      Instagram
     </a>
   </div>
+  </div>
+  <img src="mom.jpg" alt="My profile picture" class="profile-pic">
 </section>
 
 <section id="about">
@@ -117,7 +114,7 @@
     <div class="card">
       <img src="vibe.jpg" alt="Vibe Coding">
       <h3>Vibe Coding</h3>
-      <p>Top 5 Finalist – ALX Ethiopia</p>
+      <p>Top 5 Finalist &ndash; ALX Ethiopia</p>
     </div>
 
     <div class="card">
@@ -144,18 +141,19 @@
 
 <section id="contact">
   <h2>Contact Me</h2>
-  <input type="text" placeholder="Your Name">
-  <input type="email" placeholder="Your Email">
-  <textarea placeholder="Message"></textarea>
-  <button onclick="sendMessage()">Send Message</button>
+  <label for="contact-name">Your name</label><input id="contact-name" type="text" autocomplete="name" placeholder="Your Name">
+  <label for="contact-email">Your email</label><input id="contact-email" type="email" autocomplete="email" placeholder="Your Email">
+  <label for="contact-message">Message</label><textarea id="contact-message" placeholder="Message"></textarea>
+  <button id="send-message" type="button">Send Message</button>
+  <p id="contact-feedback" role="status" aria-live="polite"></p>
 
-  <a href="https://www.linkedin.com/in/mehret-araya" target="_blank" class="linkedin-btn">
+  <a href="https://www.linkedin.com/in/mehret-araya" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
   My LinkedIn
 </a>
 </section>
 
 <footer>
-  <p>© 2026 Mehret Araya</p>
+  <p>&copy; 2026 Mehret Araya</p>
 </footer>
 
 <script src="script.js"></script>
