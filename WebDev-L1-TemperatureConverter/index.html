@@ -32,6 +32,9 @@
                 <input 
                     type="number" 
                     id="temperature"
+                    inputmode="decimal"
+                    step="any"
+                    aria-describedby="errorMessage"
                     placeholder="Enter value"
                 >
 
@@ -63,12 +66,12 @@
             </div>
 
 
-            <button id="convertBtn">
+            <button id="convertBtn" type="button">
                 Convert
             </button>
 
 
-            <div id="result" class="result">
+            <div id="result" class="result" aria-live="polite">
 
                 <h2>Results</h2>
 
@@ -90,7 +93,7 @@
             </div>
 
 
-            <p id="errorMessage"></p>
+            <p id="errorMessage" role="alert" aria-live="assertive"></p>
 
 
         </div>
